@@ -1,0 +1,26 @@
+# Check http://editorconfig.org for more information
+# This is the main config file for this project:
+root = true
+
+[*]
+charset = utf-8
+trim_trailing_whitespace = true
+end_of_line = lf
+indent_style = space
+insert_final_newline = true
+indent_size = 2
+
+[*.{rs,py,pyi,toml}]
+indent_size = 4
+
+[*.snap]
+trim_trailing_whitespace = false
+
+[*.md]
+max_line_length = 100
+
+[crates/ruff_linter/resources/test/fixtures/pygrep_hooks/PGH004_1.py]
+insert_final_newline = false
+
+[crates/ruff_linter/resources/test/fixtures/flake8_simplify/SIM108.py]
+trim_trailing_whitespace = false
